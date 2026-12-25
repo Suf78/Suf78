@@ -3,7 +3,7 @@
 ## 🌙 Assalam o Alaikum, I am Sufiya!
 
 I am a third-year Computer Science student (minor in Data Engineering) at Alliance University, Bengaluru.
-I like building AI agents, cloud apps and data tools, mostly with a hackathon team and lots of chai ☕
+I like building AI agents, cloud apps and data tools, mostly with a hackathon team and lots of coffee ☕
 
 - 🌱 Right now: starting my Social Winter of Code (Season 7) journey
 - 🤝 Core team, AWS Student Builders Group
